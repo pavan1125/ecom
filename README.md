@@ -58,3 +58,14 @@ src/
 - React 19
 - React Router 7
 - Tailwind CSS 4
+
+## Deploy on Vercel
+
+This app uses client-side routing (`/login`, `/shop`, etc.). Vercel must serve `index.html` for all routes — `vercel.json` in the repo handles that.
+
+**Vercel project settings:**
+- Framework Preset: **Vite**
+- Build Command: `npm run build`
+- Output Directory: `dist`
+
+After connecting the GitHub repo, redeploy once `vercel.json` is on `main`.
